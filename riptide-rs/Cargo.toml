@@ -30,7 +30,7 @@ indicatif = "0.17"
 lofty = "0.24"
 m3u8-rs = "6"
 open = "5"
-redb = "=4.1.0"
+redb = "=5.0.0"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
 ring = "0.17"
 serde = { version = "1.0", features = ["derive"] }
@@ -39,7 +39,7 @@ tempfile = "3"
 thiserror = "2"
 time = { version = "0.3", features = ["formatting", "parsing", "serde"] }
 tokio = { version = "1", features = ["fs", "io-util", "macros", "process", "rt-multi-thread", "signal", "sync", "time"] }
-toml = "0.9"
+toml = "1.0"
 url = { version = "2", features = ["serde"] }
 
 [workspace.lints.rust]
